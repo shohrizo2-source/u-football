@@ -1,0 +1,6 @@
+{
+  "appId": "com.nova.messenger",
+  "appName": "NOVA 3D Messenger",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
